@@ -22,7 +22,7 @@ public class MainActivity extends AppCompatActivity {
         iB = findViewById(R.id.iB);
         iV = findViewById(R.id.iV);
     }
-
+//Hello Word
     public void go(View view)
     {
         num = (int) (Math.random() * 3 + 1);
